@@ -3,8 +3,8 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=FFFFFF&size=35&center=true&vCenter=true&width=1000&lines=Hi!;+:%29)](https://git.io/typing-svg)
 
 ## About me:
-- 10 Hackathons 🏆
-- 6 papers
+- 17 Hackathons 🏆
+- 7 papers
 - 4 years of experience 
 - 1 focus: Solving problems through data 
 
